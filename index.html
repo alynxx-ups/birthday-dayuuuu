@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Dayuu!</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #17002e, #642c83, #e87991);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-x: hidden;
+    padding: 30px 0;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 45px 45px;
+    opacity: 0.3;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    padding: 30px 22px;
+    width: 90%;
+    max-width: 450px;
+    background: rgba(255,255,255,0.13);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 25px;
+    box-shadow: 0 10px 40px #0005;
+}
+
+h1 {
+    font-size: 35px;
+    color: #ffda79;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 15px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 20px;
+    animation: bounce 2s infinite;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ffda79;
+    color: #38104f;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+#pesan {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 18px;
+    animation: muncul 1s ease;
+}
+
+#pesan h2 {
+    color: #ffda79;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+#pesan p {
+    white-space: pre-line;
+}
+
+.balon {
+    position: fixed;
+    bottom: -100px;
+    font-size: 40px;
+    animation: terbang 10s linear infinite;
+    z-index: 1;
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes terbang {
+    to {
+        transform: translateY(-120vh) rotate(25deg);
+    }
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="balon" style="left:10%">🎈</div>
+<div class="balon" style="left:80%;animation-delay:3s">🎈</div>
+<div class="balon" style="left:50%;animation-delay:5s">🎈</div>
+<div class="balon" style="left:30%;animation-delay:7s">🎈</div>
+
+<div class="container">
+
+    <h1>🎉 Happy Birthday! 🎉</h1>
+
+    <p class="subtitle">
+        A special day for someone special 💗
+    </p>
+
+    <div class="cake">🎂</div>
+
+    <h2>It's Your Special Day!</h2>
+
+    <p>
+        Hari ini adalah hari yang spesial.
+        Ada seseorang yang sedang bertambah usia!
+    </p>
+
+    <button onclick="bukaPesan()">
+        Buka Pesan Spesial 💌
+    </button>
+
+    <div id="pesan">
+
+        <h2>💗 Happy Birthday Dayuuu! 💗</h2>
+
+        <p>
+Selamat ulang tahun Dayuuuu! 🎂🎉
+
+Semoga panjang umur, sehat selalu,
+dilancarkan semua urusannya, dimudahkan
+segala impiannya, dan selalu diberikan
+kebahagiaan setiap harinya.
+
+Semoga di umur yang baru ini semakin
+banyak hal baik yang datang, semakin
+sukses, dan semua yang dicita-citakan
+bisa tercapai.
+
+Jangan lupa tetap jadi Dayuu yang ceria,
+jangan gampang menyerah, dan terus
+semangat menjalani hari-harinya.
+
+Oh iyaaa, semoga makin jago main ML-nyaaa,
+makin GG, makin sering MVP, dan jangan
+sering lose streak yaaa wkwkwk! 🤣
+
+Semoga rank-nya semakin tinggi,
+skill semakin meningkat, dan selalu
+dapat tim yang nggak beban HAHAHA.
+
+Pokoknya semoga hari ini menjadi hari
+yang paling menyenangkan buat Dayuuu.
+
+Sekali lagi, HAPPY BIRTHDAY DAYUUUU! ❤️
+
+🎂🎁🎉💗
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+function bukaPesan() {
+    const pesan = document.getElementById("pesan");
+
+    if (pesan.style.display === "block") {
+        pesan.style.display = "none";
+    } else {
+        pesan.style.display = "block";
+        pesan.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+    }
+}
+</script>
+
+</body>
+</html>
